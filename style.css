@@ -375,13 +375,13 @@ a .fa-brands:hover{
     height: 40rem;
    }
     .hero h1{
-        font-size: 4rem;
-        line-height: 5rem ;
+        font-size: 2rem;
+        line-height: 3rem ;
     }
 
     .hero button{
-        font-size: 3rem;
-        width: 25rem;
+        font-size: 2rem;
+        width: 20rem;
     }
 
     .szolg-card-title{
@@ -403,4 +403,5 @@ a .fa-brands:hover{
 @media (min-width:1440) {
     .hero button{
     }
+
 }
