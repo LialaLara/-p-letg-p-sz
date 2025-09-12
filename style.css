@@ -4,11 +4,12 @@
 body {
     background-color: #4e4e4e;
     font-family: 'Saira';
-    color: whitesmoke;
+    color:  rgb(247, 247, 247);;
     overflow-x: hidden;
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+    width: 100%;
 }
 nav {
     display: flex;
@@ -55,9 +56,9 @@ nav {
     
 }
 .hero a .contact{
-    font-size: 3rem;
+    font-size:  3rem;
     font-weight: 700;
-    width: 25rem;
+    width:  25rem;
     padding: 10px 15px 10px 15px;
     border: 5px solid whitesmoke;
     border-radius: 50px;
@@ -158,7 +159,7 @@ nav {
        transform: translateX(0);
     }
 }
-/*----SZOLGÁLTATÁSOK----/*/
+/*----SZOlGÁLTATÁSOK----/*/
 
 .szolgaltatasok h2{
     justify-self: center;
@@ -173,8 +174,10 @@ nav {
 .szolg-card{
     background: radial-gradient(#111 5%, #000 90%);
     position: relative;
-    width: 36rem;
-    height: 22rem;
+    max-width: 36rem;
+    min-width: 40vw;
+    max-height: 24rem;
+    min-height: 10rem;
     border-radius: 15px;
     overflow: hidden;
     transform: scale 2s ease-out;
@@ -196,7 +199,7 @@ nav {
     position: relative;
 }
 
-.szolgaltatasok img:first-of-type{
+.szolgaltatasok img{
     transform: translateX(-2rem);
 }
 .szolgaltatasok img:hover{
@@ -205,22 +208,27 @@ nav {
 .szolgimage{
     margin-top: -3rem;
 }
+.szolg-card-csap{
+    height: 100%;
+    width: auto;
+}
 
 .vizcsapimage{
-    margin-top: -2rem;
+    bottom: 1rem;
 }
 
 .szolg-card-title{
     position: absolute;
-    color: whitesmoke;
+    color: rgb(247, 247, 247);
     width: 70%;
     font-size: 2.5rem;
-    bottom: 4rem;
+    bottom: 6rem;
     margin: 0 5rem 0 5rem;
     text-align: center;
     cursor: pointer;
     transition: opacity 1s ease-out;
     pointer-events: none;
+    line-height: 3rem;
 }
 
 /*-----KAPCSFELVÉTEL----*/
@@ -240,6 +248,7 @@ nav {
 .kapcsfelv h2{
     font-size: 4rem;
     font-weight: 600;
+    
 }
 
 
@@ -264,7 +273,7 @@ footer h3{
 }
 
 footer p{
-    font-size: 1.5rem;
+    font-size:1.5rem;
     font-weight: 400;
 }
 
@@ -282,59 +291,113 @@ a .fa-brands:hover{
 
 /*-----MEDIA------*/
 
-@media (min-width: 320px){
+@media (min-width: 320px) and (max-width: 519px) {
+
     nav {
     display: flex;
     width: 100%;
     justify-content: center;
     align-items: center;
+    height: fit-content;
+    }
+    .logo{
+        width: 5rem;
+    }
+
+    .hero{
+        height: 30rem;
     }
 
     .kapcsfelv h2, .mailsender h2, .priority h2, .szolgaltatasok h2{
-        font-size: 3rem;
-    }
-   .hero{
-    height: 35rem;
-   }
-    .hero h1{
-        font-size: 2.5rem;
-        line-height: 3rem ;
-    }
-
-    .hero button{
         font-size: 2rem;
-        width: 20rem;
+        text-align: center;
     }
+    .hero a .contact{
+        font-size: 1.5rem;
+        width: 70vw;
+        border: 4px solid;
+    }
+
+    .hero h1{
+        font-size: 1.5rem;
+        line-height: 2rem ;
+        margin: 1rem;
+    }
+
+    .card p{
+    font-size: 1rem; 
+ }
+
+  .card img{
+    height: 5rem; 
+ }
+    .card h3{
+    font-size: 1.5rem;
+    }
+    .szolg-card{
+    height: 10rem;
+    width: 15rem;
+  }
     .szolgimage{
-    margin-top: 0rem;
-}
-
-
-   .vizcsapimage{
-    margin-top: 0rem;
-}
+    left: 1rem;
+    margin-top: 0;
+    }
+    .radiatorimage{
+        left: 1rem;
+    }
+  .szolg-card-title{
+    width: 80%;
+    font-size: 1.2rem;
+    bottom: 1.5rem;
+    margin: 0 1rem 0 1rem;
+    line-height: 2rem;
+ }
 
    .szolg-card-csap{
     height: 100%;
     width: auto;
+    left: 1rem
    }
 
-    input, .mailsender textarea{
-        width: 25rem;
-    }
+    .vizcsapimage{
+    left: 1rem;
+    bottom: 0.2rem;
+   }
 
-    .kapcsfelv, picture{
-        width: 60rem;
+   .kapcsfelv h2{
+    max-width: 70vw;
+    line-height: 2.5rem;
+   }
+
+    .kapcsfelv{
+        width: 100vw;
         height: auto;
         margin: 0;
         justify-self: center;
     }
+
+   footer h3{
+    font-size: 1rem;
+    font-weight: 700
+}
+
+footer p{
+    font-size:1rem;
+    font-weight: 400;
+}
+
+
+a .fa-brands {
+    font-size: 1rem;
+    padding: 0.5rem 1rem 1rem 1rem;
+} 
  
 }
 
-@media (min-width: 520px){
+@media (min-width: 520px) and (max-width: 1023px ){
+
    .hero{
-    height: 35rem;
+    height: 15rem;
    }
     .hero h1{
         font-size: 2.5rem;
@@ -345,10 +408,12 @@ a .fa-brands:hover{
         font-size: 2rem;
         width: 20rem;
     }
-
-    input, .mailsender textarea{
-        width: 25rem;
-    }
+   .kapcsfelv{
+    width: 20rem;
+    height: auto;
+    margin: 0;
+    justify-self: center;
+   }
 
    .szolg-card-title{
     position: absolute;
@@ -358,15 +423,13 @@ a .fa-brands:hover{
     display: flex;
     justify-content: center; 
 }
-
-
     .kapcsfelv img{
         height: auto;
         width: 95%; 
     }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1024px) and (max-width: 1300px) {
     .kapcsfelv h2, .mailsender h2, .priority h2, .szolgaltatasok h2{
         font-size: 4rem;
     }
@@ -375,33 +438,39 @@ a .fa-brands:hover{
     height: 40rem;
    }
     .hero h1{
-        font-size: 2rem;
-        line-height: 3rem ;
+        font-size: 4rem;
+        line-height: 5rem ;
     }
 
     .hero button{
-        font-size: 2rem;
+        font-size: 3rem;
+        width: 25rem;
+    }
+
+    .szolg-card{
+        height: 16rem;
         width: 20rem;
     }
 
     .szolg-card-title{
     position: absolute;
-    font-size: 2.5rem;
+    font-size: 2rem;
     text-align: center;  
-}
+    bottom: 2rem;
+    width: 80%;
+    margin: 0;
+    left: 1rem
+ }
 
-    input, .mailsender textarea{
-          width: 40vw;
-    }
+
 
     .kapcsfelv img{
         height: auto;
-        width: 90%;
+        width: 60rem;
     }
 }
 
-@media (min-width:1440) {
+@media (min-width:1440px) {
     .hero button{
     }
-
 }
